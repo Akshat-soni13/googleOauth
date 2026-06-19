@@ -1,0 +1,5 @@
+when some one click on google login button we get user data from google 
+
+
+1)CLient id and Lient secret nikala then passport ans passport 2.0 install karo npm then 
+2)

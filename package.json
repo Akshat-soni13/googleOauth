@@ -1,0 +1,30 @@
+{
+  "name": "googloauth",
+  "version": "1.0.0",
+  "description": "Before we begin, ensure you have the following:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akshat-soni13/googleOauth.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Akshat-soni13/googleOauth/issues"
+  },
+  "homepage": "https://github.com/Akshat-soni13/googleOauth#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "morgan": "^1.11.0",
+    "passport": "^0.7.0",
+    "passport-auth0": "^1.4.5",
+    "passport-google-oauth20": "^2.0.0"
+  }
+}
